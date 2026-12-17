@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/362d8d92-5c0d-40e9-88a1-ddead0574a89.png" alt="MLMA logo" width="300"/>
+<img src="assets/362d8d92-5c0d-40e9-88a1-ddead0574a89.png" alt="MLMA logo" width="200"/>
 <h1>MLMA: From Mono to MultiLingual ASR with MAmba-Based Architecture</h1>
 <p><b>The first Mamba-based multilingual ASR system trained at scale: 11,840 hours, six European languages.</b></p>
 <p>
